@@ -11,8 +11,16 @@
     "manual": true,
     "categoria": "Casa",
     "titulo": "Mini Processador Triturador de Alimentos USB",
-    "preco": 27.50,
+    "preco": R$ 27.50,
     "imagem": "https://placeholder.com",
     "link": "https://shopee.com.br"
   }
+  {
+    "manual": true,
+    "categoria": "Beleza e cuidado pessoal",
+    "titulo": "Óleo Labial Hidratante Space Lady",
+    "preco": 56.99,
+    "imagem": "https://placeholder.com",
+    "link": "https://shopee.com.br/flash_sale?categoryId=11&fromItem=58268897028&promotionId=529421232713765"
+  }  
 ]
