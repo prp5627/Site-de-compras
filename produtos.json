@@ -1,0 +1,18 @@
+[
+  {
+    "manual": true,
+    "categoria": "Tecnologia",
+    "titulo": "Fone de Ouvido Bluetooth Sem Fio Esportivo",
+    "preco": 49.90,
+    "imagem": "https://placeholder.com",
+    "link": "https://shopee.com.br"
+  },
+  {
+    "manual": true,
+    "categoria": "Casa",
+    "titulo": "Mini Processador Triturador de Alimentos USB",
+    "preco": 27.50,
+    "imagem": "https://placeholder.com",
+    "link": "https://shopee.com.br"
+  }
+]
