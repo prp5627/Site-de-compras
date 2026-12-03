@@ -14,5 +14,13 @@
     "preco": 27.50,
     "imagem": "https://placeholder.com",
     "link": "https://shopee.com.br"
+  },
+  {
+    "manual": true,
+    "categoria": "Beleza",
+    "titulo": "Hidratante labial Space Lady",
+    "preco": 56.99,
+    "imagem": "https://placeholder.com",
+    "link": "https://shopee.com.br"
   }
 ]
