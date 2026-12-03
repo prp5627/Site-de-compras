@@ -5,15 +5,15 @@
     "titulo": "Fone de Ouvido Bluetooth Sem Fio Esportivo",
     "preco": 49.90,
     "imagem": "https://placeholder.com",
-    "link": "https://shopee.com.br"
-  },
+    "link": "https://shopee.com.br",
+  }
   {
     "manual": true,
     "categoria": "Casa",
     "titulo": "Mini Processador Triturador de Alimentos USB",
     "preco": R$ 27.50,
     "imagem": "https://placeholder.com",
-    "link": "https://shopee.com.br"
+    "link": "https://shopee.com.br",
   }
   {
     "manual": true,
@@ -21,6 +21,6 @@
     "titulo": "Óleo Labial Hidratante Space Lady",
     "preco": 56.99,
     "imagem": "https://placeholder.com",
-    "link": "https://shopee.com.br/flash_sale?categoryId=11&fromItem=58268897028&promotionId=529421232713765"
+    "link": "https://shopee.com.br/flash_sale?categoryId=11&fromItem=58268897028&promotionId=529421232713765",
   }  
 ]
