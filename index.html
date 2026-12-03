@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compras — Achadinhos e Ofertas Shopee</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1>🛍️ Compras</h1>
+      <p>Seleção diária de ofertas, cupons e achadinhos</p>
+      <input type="text" id="busca" placeholder="Buscar produto...">
+    </div>
+  </header>
+
+  <nav class="categorias container" id="filtros">
+    <button class="ativo" data-cat="Todos">Todos</button>
+    <button data-cat="Casa">Casa</button>
+    <button data-cat="Tecnologia">Tecnologia</button>
+    <button data-cat="Moda">Moda</button>
+    <button data-cat="Beleza">Beleza</button>
+  </nav>
+
+  <main class="container">
+    <div id="vitrine" class="grid-produtos"></div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Aviso de Transparência:</strong> Como afiliado Shopee, o site <strong>Compras</strong> pode receber comissões por compras qualificadas feitas através dos links desta página, sem custo adicional para você.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
